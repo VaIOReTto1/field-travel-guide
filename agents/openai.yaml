@@ -1,0 +1,4 @@
+interface:
+  display_name: "自由行图文攻略"
+  short_description: "把行程和收藏整理成按天可执行、兼顾交通餐饮与风景人像的旅行攻略"
+  default_prompt: "用 $field-travel-guide 整理这次旅行，按天列出路线、往返交通、餐馆和拍照机位。"
